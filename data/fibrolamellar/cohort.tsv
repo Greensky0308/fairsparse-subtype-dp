@@ -1,0 +1,51 @@
+AGE	SEX	fusion_status	cohort	histology	sample_type
+32	F	positive	Francisco2022	FLC	Recurrent
+25	F	positive	Francisco2022	FLC	Primary
+27	F	positive	Francisco2022	FLC	Primary
+27	F	positive	Francisco2022	FLC	Primary
+15	M	positive	Francisco2022	FLC	Primary
+19	F	positive	Francisco2022	FLC	Primary
+21	M	positive	Francisco2022	FLC	Primary
+12	M	positive	Francisco2022	FLC	Metastatic
+25	F	positive	Francisco2022	FLC	Primary
+29	M	positive	Francisco2022	FLC	Primary
+36	M	positive	Francisco2022	FLC	Metastatic
+24	F	positive	Francisco2022	FLC	Metastatic
+27	M	positive	Francisco2022	FLC	Metastatic
+20	F	positive	Francisco2022	FLC	Metastatic
+16	M	positive	Francisco2022	FLC	Primary
+28	M	positive	Francisco2022	FLC	Primary
+27	M	positive	Francisco2022	FLC	Recurrent
+17	F	positive	Francisco2022	FLC	Metastatic
+48	F	positive	Francisco2022	FLC	Metastatic
+17	M	positive	Francisco2022	FLC	Metastatic
+18	F	positive	Francisco2022	FLC	Primary
+19	M	positive	Francisco2022	FLC	Metastatic
+22	F	positive	Francisco2022	FLC	Metastatic
+18	M	positive	Francisco2022	FLC	Primary
+18	F	positive	Francisco2022	FLC	Primary
+30	F	positive	Francisco2022	FLC	Metastatic
+29	F	positive	Francisco2022	FLC	Metastatic
+31	F	positive	Francisco2022	FLC	Metastatic
+27	F	positive	Francisco2022	FLC	Metastatic
+16	F	positive	Francisco2022	FLC	Metastatic
+54	M	positive	Francisco2022	FLC	Metastatic
+18	M	positive	Francisco2022	FLC	Primary
+73	M	negative	Hirsch2020	HCC	
+53	F	negative	Hirsch2020	HCC	
+56	M	negative	Hirsch2020	HCC	
+39	M	negative	Hirsch2020	HCC	
+57	F	negative	Hirsch2020	HCC	
+37	F	negative	Hirsch2020	HCC	
+48	M	negative	Hirsch2020	HCC	
+51	F	negative	Hirsch2020	HCC	
+73	M	negative	Hirsch2020	HCC	
+67	F	negative	Hirsch2020	HCC	
+51	F	negative	Hirsch2020	FLC	
+65	F	negative	Hirsch2020	FLC	
+54	F	negative	Hirsch2020	mixed-FLC/HCC	
+40	F	negative	Hirsch2020	mixed-FLC/HCC	
+38	F	negative	Hirsch2020	mixed-FLC/HCC	
+39	F	negative	Hirsch2020	mixed-FLC/HCC	
+27	M	negative	Hirsch2020	mixed-FLC/HCC	
+50	F	negative	Hirsch2020	mixed-FLC/HCC	
